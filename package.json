@@ -1,0 +1,40 @@
+{
+  "name": "@claytoncyber/dmarc-dnssec-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency passive email & DNS security posture auditor (SPF, DMARC, MTA-STS, BIMI, DNSSEC, CAA, MX) over Cloudflare 1.1.1.1 DoH.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Clayton Cybersecurity LLC <support@claytoncyber.com> (https://claytoncyber.com)",
+  "homepage": "https://claytoncyber.com/tools/email-check/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/claytoncybersecurity/dmarc-dnssec-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/claytoncybersecurity/dmarc-dnssec-audit/issues"
+  },
+  "bin": {
+    "dmarc-dnssec-audit": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/audit.test.mjs"
+  },
+  "keywords": [
+    "dmarc",
+    "spf",
+    "dnssec",
+    "mta-sts",
+    "bimi",
+    "caa",
+    "email-security",
+    "dns-security",
+    "cybersecurity",
+    "devsecops"
+  ]
+}
